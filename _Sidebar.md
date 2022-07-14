@@ -1,4 +1,4 @@
-[[[https://github.com/PlayCover/PlayCover/blob/develop/images/logo.png|alt="PlayCover Logo"|height=210px|width=210px]]](https://playcover.io)
+[[[https://github.com/PlayCover/PlayCover/blob/develop/images/logo.png|alt="PlayCover Logo"|height=150px|width=150px]]](https://playcover.io)
 
 PlayCover
 =====================
