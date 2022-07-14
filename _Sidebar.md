@@ -6,17 +6,17 @@ Official Wiki for PlayCover Community Edition
 
 ### [[Prerequisites]]
 
-* Homebrew
-* ldid
+* Install Prerequisites
 
-### Getting PlayCover
+### [[Getting PlayCover]]
 
 * Download Playcover
 * Install PlayCover
 
-### Getting Apps/Games
+### [[Getting Apps/Games]]
 
 * Genshin Impact
+* General App/Game
 
 ### [[Keymapping]]
 
@@ -39,15 +39,15 @@ Official Wiki for PlayCover Community Edition
 * Push your changes
 * Open a Pull Request
 
-### [[Contact]]
-
-* [Discord](https://discord.gg/rMv5qxGTGC)
-
 ### [[Credit]]
 
 * Major Contributions
 * Minor Contributions
 * Translators
 
-### Translations (Unofficial)
+### [[Translations]] (Unofficial)
 * Pending
+
+### [[Contact]]
+
+* [Discord](https://discord.gg/rMv5qxGTGC)
