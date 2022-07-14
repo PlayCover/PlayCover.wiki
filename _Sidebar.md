@@ -2,9 +2,6 @@
 
 PlayCover
 =====================
-
-### [[Home]]
-
 Official Wiki for PlayCover Community Edition
 
 ### [[Prerequisites]]
