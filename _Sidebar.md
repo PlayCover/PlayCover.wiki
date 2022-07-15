@@ -5,7 +5,7 @@ PlayCover
 Official Wiki for PlayCover Community Edition
 
 <details>
-  <summary>[[Getting PlayCover]]</summary>
+  <summary>[[Getting Started]]</summary>
 
 * Download Playcover
 * Install PlayCover
