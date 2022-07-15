@@ -5,13 +5,6 @@ PlayCover
 Official Wiki for PlayCover Community Edition
 
 <details>
-  <summary>[[Prerequisites]]</summary>
-
-* [Homebrew](Prerequisites#homebrew)
-* [ldid](Prerequisites#ldid-lowercase-l)
-</details>
-
-<details>
   <summary>[[Getting PlayCover]]</summary>
 
 * Download Playcover
