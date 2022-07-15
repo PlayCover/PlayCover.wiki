@@ -1,4 +1,4 @@
-Before you can download PlayCover, you need to make sure a few pieces of software are installed on your system. If you already have these installed, feel free to move onto [Getting PlayCover](https://github.com/PlayCover/PlayCover/wiki/Getting-PlayCover).
+Before you can download PlayCover, you need to make sure a few pieces of software are installed on your system. If you already have these installed, feel free to move on to [Getting PlayCover](https://github.com/PlayCover/PlayCover/wiki/Getting-PlayCover).
 
 **Please refer to the screenshots for clarification.**
 
@@ -41,7 +41,9 @@ _NOTE: You will not see any input when you type your password. It **IS** typing!
 
 5. Wait until the installation is done. Your output should match the screenshot below.
 
-![image](https://user-images.githubusercontent.com/62909766/179180669-d4a0484b-dd56-481d-9a71-1f5ed43ca503.png)
+![image](https://user-images.githubusercontent.com/62909766/179180669-d4a0484b-dd56-481d-9a71-1f5ed43ca503.png#gh-dark-mode-only)
+![image](https://user-images.githubusercontent.com/62909766/179182312-4cc179de-7826-428d-b0f5-41523168e0a2.png#gh-light-mode-only)
+
 
 <!---
 <img width="1040" alt="image" src="https://user-images.githubusercontent.com/62909766/179173511-b8a955f8-2b65-4e14-9178-bbc25fe98cdf.png">
@@ -55,7 +57,7 @@ _NOTE: You will not see any input when you type your password. It **IS** typing!
 <img width="1040" alt="image" src="https://user-images.githubusercontent.com/62909766/179173717-29f07e7a-ebf1-4af7-89ae-b3d195221174.png">
 -->
 
-7. Ensure Homebrew was installed and setup properly by running the following command:
+7. Ensure Homebrew was installed and set up correctly by running the following command:
 
 ```sh
 brew
@@ -63,6 +65,6 @@ brew
 
 <img width="1040" alt="image" src="https://user-images.githubusercontent.com/62909766/179173899-19ebd9e9-b330-452e-b406-de4bb24c00ed.png">
 
-8. If your ouput matched the screenshot above, congrats. You have succesfully installed and setup Homebrew. Continue to install [ldid](https://formulae.brew.sh/formula/ldid)
+8. If your output matched the screenshot above, congrats. You have successfully installed and set up Homebrew. Continue to install [ldid](https://formulae.brew.sh/formula/ldid)
 
 ### ldid (lowercase L)
