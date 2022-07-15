@@ -4,51 +4,72 @@ PlayCover
 =====================
 Official Wiki for PlayCover Community Edition
 
-### [[Prerequisites]]
+<details>
+  <summary>[[Prerequisites]]</summary>
 
 * [Homebrew](Prerequisites#homebrew)
 * [ldid](Prerequisites#ldid-lowercase-l)
+</details>
 
-### [[Getting PlayCover]]
+<details>
+  <summary>[[Getting PlayCover]]</summary>
 
 * Download Playcover
 * Install PlayCover
+</details>
 
-### [[Getting Apps/Games]]
+<details>
+  <summary>[[Getting Apps/Games]]</summary>
 
 * Genshin Impact
 * General App/Game
+</details>
 
-### [[Keymapping]]
+<details>
+  <summary>[[Keymapping]]</summary>
 
 * Button Events
 * Flow Control
 * Importing Keybinds
 * Exporting Keybinds
+</details>
 
-### [[Building from Source]]
+<details>
+  <summary>[[Building from Source]]</summary>
 
 * Install Prerequisites
 * Get Started
 * Building
+</details>
  
-### [[Contributing]]
+<details>
+  <summary>[[Contributing]]</summary>
 
 * Create a Fork
 * Create a Feature Branch
 * Commit your changes
 * Push your changes
 * Open a Pull Request
+</details>
 
-### [[Credit]]
+<details>
+  <summary>[[Credit]]</summary>
 
 * Major Contributions
 * Minor Contributions
 * Translators
+</details>
 
-### [[Translations]] (Unofficial)
+<details>
+  <summary>[[Translations]] (Unofficial)</summary>
+
 * Pending
+</details>
 
-### [[Contact]]
+<details>
+  <summary>[[Contact]]</summary>
 
 * [Discord](https://discord.gg/rMv5qxGTGC)
+</details>
+
+
