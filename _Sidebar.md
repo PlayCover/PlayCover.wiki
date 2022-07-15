@@ -6,7 +6,8 @@ Official Wiki for PlayCover Community Edition
 
 ### [[Prerequisites]]
 
-* Install Prerequisites
+* [Homebrew](#Homebrew)
+* [ldid](#ldid)
 
 ### [[Getting PlayCover]]
 
