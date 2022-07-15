@@ -1,3 +1,5 @@
+![GitHub-Mark-Light](https://user-images.githubusercontent.com/3369400/139447912-e0f43f33-6d9f-45f8-be46-2df5bbc91289.png#gh-dark-mode-only)![GitHub-Mark-Dark](https://user-images.githubusercontent.com/3369400/139448065-39a229ba-4b06-434b-bc67-616e2ed80c8f.png#gh-light-mode-only)
+
 Before you can download PlayCover, you need to make sure a few pieces of software are installed on your system. If you already have these installed, feel free to move on to [Getting PlayCover](https://github.com/PlayCover/PlayCover/wiki/Getting-PlayCover).
 
 **Please refer to the screenshots for clarification.**
