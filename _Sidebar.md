@@ -7,7 +7,7 @@ Official Wiki for PlayCover Community Edition
 ### [[Prerequisites]]
 
 * [Homebrew](/Prerequisites#Homebrew)
-* [ldid](#ldid (/Prerequisites#ldid-lowercase-l)
+* [ldid](/Prerequisites#ldid-lowercase-l)
 
 ### [[Getting PlayCover]]
 
