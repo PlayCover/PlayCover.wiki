@@ -7,7 +7,7 @@ Official Wiki for PlayCover Community Edition
 <details>
   <summary>[[Getting Started]]</summary>
 
-* [Download Playcover](/Getting-Started#download-playcover)
+* [Download Playcover](Getting-Started#download-playcover)
 * Install PlayCover
 </details>
 
