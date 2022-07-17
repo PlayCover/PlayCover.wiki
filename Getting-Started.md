@@ -6,12 +6,12 @@
 
 ## Install PlayCover
 1. Open the downloaded .dmg file
-2. Drag and Drop the PlayCover Icon onto the Applications folder icon
+2. Drag and Drop the PlayCover icon onto the Applications folder icon
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image (2)](https://user-images.githubusercontent.com/62909766/179423965-cb4df8e5-c65a-45b7-9f44-e976a8e6f326.png)
 
 ## 
-You have successfully installed PlayCover. Continue to [[Getting Apps/Games]]
+You have successfully installed PlayCover. Continue to [[Getting Apps & Games]]
 <!---
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image_3_1_75](https://user-images.githubusercontent.com/62909766/179424156-ba046dd0-f66d-481c-b34a-f28af2d924e6.png)
 -->
