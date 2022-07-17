@@ -7,6 +7,11 @@ PlayCover
 Official Wiki for PlayCover Community Edition
 
 <details>
+  <summary>[[Home]]</summary>
+
+</details>
+
+<details>
   <summary>[[Getting Started]]</summary>
 
 * [Download Playcover](Getting-Started#download-playcover)
