@@ -20,7 +20,7 @@ Official Wiki for PlayCover Community Edition
   <summary>[[Getting Apps & Games]]</summary>
 
 * Genshin Impact
-* General App/Game
+* General Instructions
 </details>
 
 <details>
