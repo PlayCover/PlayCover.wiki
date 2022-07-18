@@ -6,16 +6,14 @@ PlayCover
 =====================
 Official Wiki for PlayCover Community Edition
 
-<details>
-  <summary>[[Home]]</summary>
-
-</details>
+▶ [[Home]]
 
 <details>
   <summary>[[Getting Started]]</summary>
 
 * [Download Playcover](Getting-Started#download-playcover)
 * [Install PlayCover](Getting-Started#download-playcover)
+* [Setup PlayCover](Getting-Started#setup-playcover)
 </details>
 
 <details>
