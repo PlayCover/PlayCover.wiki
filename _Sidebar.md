@@ -6,7 +6,7 @@ PlayCover
 =====================
 Official Wiki for PlayCover Community Edition
 
-▶ [[Home]]
+[[Home]]
 
 <details>
   <summary>[[Getting Started]]</summary>
