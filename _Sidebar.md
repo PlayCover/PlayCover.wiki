@@ -17,7 +17,7 @@ Official Wiki for PlayCover Community Edition
 </details>
 
 <details>
-  <summary>[[Getting Apps & Games]]</summary>
+  <summary>[[Getting Apps and Games]]</summary>
 
 * Genshin Impact
 * General Instructions
