@@ -2,6 +2,7 @@
 1. Head over to the [latest](https://github.com/PlayCover/PlayCover/releases/latest) release
 2. Locate and download the .dmg file from the assets tab
 
+![[Downloads](https://github.com/PlayCover/PlayCover/releases/latest)](https://user-images.githubusercontent.com/62909766/179423373-267991a1-f390-4985-86e2-846162adc707.png)
 <img width="904" src="https://user-images.githubusercontent.com/62909766/179423373-267991a1-f390-4985-86e2-846162adc707.png" href="https://github.com/PlayCover/PlayCover/releases/latest">
 
 ## Install PlayCover
