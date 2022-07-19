@@ -1,9 +1,8 @@
 ## Download PlayCover
-1. Head over to the [latest](https://github.com/PlayCover/PlayCover/releases/latest) release
+1. Head over to the [latest release](https://github.com/PlayCover/PlayCover/releases/latest)
 2. Locate and download the .dmg file from the assets tab
 
-![[Downloads](https://github.com/PlayCover/PlayCover/releases/latest)](https://user-images.githubusercontent.com/62909766/179423373-267991a1-f390-4985-86e2-846162adc707.png)
-<img width="904" src="https://user-images.githubusercontent.com/62909766/179423373-267991a1-f390-4985-86e2-846162adc707.png" href="https://github.com/PlayCover/PlayCover/releases/latest">
+[<img width="904" src="https://user-images.githubusercontent.com/62909766/179423373-267991a1-f390-4985-86e2-846162adc707.png">](https://github.com/PlayCover/PlayCover/releases/latest)
 
 ## Install PlayCover
 1. Open the downloaded .dmg file
@@ -37,8 +36,9 @@
 
 <img width="752" src="https://user-images.githubusercontent.com/62909766/179571574-d84f9f4d-7276-4a4f-bdc5-ea508176f736.png">
 
-
 7. Wait for the installation to finish
+
+    _Please disregard the estimated install time. There is a known bug that shows extremely long times._
 
 <img width="610" src="https://user-images.githubusercontent.com/62909766/179571745-8bd47dd3-e579-46cf-a45d-9b1f741e7bb2.png">
 
