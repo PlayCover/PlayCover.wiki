@@ -8,11 +8,6 @@ Official Wiki for PlayCover Community Edition
 
 [[Home]]
 
-▶ [[Getting Started]]
-  * [Download Playcover](Getting-Started#download-playcover)
-  * [Install PlayCover](Getting-Started#download-playcover)
-  * [Setup PlayCover](Getting-Started#setup-playcover)
-
 <details>
   <summary>[[Getting Started]]</summary>
 
