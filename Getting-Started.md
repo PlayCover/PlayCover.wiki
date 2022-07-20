@@ -1,5 +1,5 @@
 ## Download PlayCover
-1. Head over to the [latest release](https://github.com/PlayCover/PlayCover/releases/latest)
+1. Click on [this link](https://github.com/PlayCover/PlayCover/releases/latest) to get to the latest release page
 2. Locate and download the .dmg file from the assets tab
 
 [<img width="904" src="https://user-images.githubusercontent.com/62909766/179423373-267991a1-f390-4985-86e2-846162adc707.png">](https://github.com/PlayCover/PlayCover/releases/latest)
@@ -16,8 +16,7 @@
 1. Open the Applications folder
 2. Right-click the PlayCover icon and click Open
 
-<img width="1047" src="https://user-images.githubusercontent.com/62909766/179435355-62096940-0d4f-4ac1-8b50-35e50e36ae7f.png">
-
+<img width="1047" src="https://user-images.githubusercontent.com/62909766/179869634-c016e4ff-1958-468c-bd2b-b889b0711ad1.png">
 
 3. Click Open on the system prompt
 
@@ -38,7 +37,7 @@
 
 7. Wait for the installation to finish
 
-    _Please disregard the estimated install time. There is a known bug that shows extremely long times._
+    _Why does it say "About 592 hours, 23 minutes, 48 seconds remaining?" Watch [this](https://youtu.be/iZnLZFRylbs)_
 
 <img width="610" src="https://user-images.githubusercontent.com/62909766/179571745-8bd47dd3-e579-46cf-a45d-9b1f741e7bb2.png">
 
