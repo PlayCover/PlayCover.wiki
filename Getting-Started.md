@@ -45,6 +45,6 @@
 
 <img width="1012" src="https://user-images.githubusercontent.com/62909766/179571806-df504632-3cfe-41d0-b23d-b2a50c88bdb5.png">
 
-You have successfully installed and set up PlayCover. Continue to [[Getting Apps & Games]]
+You have successfully installed and set up PlayCover. Continue to [[Getting Apps and Games]]
 
 
