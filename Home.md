@@ -1,1 +1,1 @@
-Welcome to PlayCover! the wiki has been moved to https://docs.playcover.io
+Welcome to PlayCover! The wiki has been moved to https://docs.playcover.io
