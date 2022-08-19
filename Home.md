@@ -1,1 +1,1 @@
-Welcome to PlayCover! This software is all about allowing you to run apps & games on your M1 device running macOS 12.0 or newer.
+Welcome to PlayCover! the wiki has been moved to https://docs.playcover.io
